@@ -1,0 +1,16 @@
+[project]
+name = "caption-the-pointer-api"
+version = "0.1.0"
+description = "FastAPI foundation for Caption the Pointer"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115,<1.0",
+  "uvicorn[standard]>=0.30,<1.0",
+  "python-multipart>=0.0.20,<1.0",
+  "faster-whisper>=1.2,<2.0",
+  "av>=11,<19",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
