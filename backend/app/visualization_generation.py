@@ -256,6 +256,8 @@ def call_provider(sources: list[dict], slide: int | None, image: str | None,
         "generationConfig": {"responseMimeType": "application/json",
                              "responseJsonSchema": schema, "maxOutputTokens": 4000},
     }
+
+
     request = urllib.request.Request(
         f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
         data=json.dumps(body).encode(),

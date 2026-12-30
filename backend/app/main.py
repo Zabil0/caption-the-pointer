@@ -32,6 +32,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+
+
 app.include_router(health_router, prefix="/api")
 app.include_router(lectures_router, prefix="/api")
 app.include_router(transcripts_router, prefix="/api")
