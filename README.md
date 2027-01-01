@@ -117,7 +117,6 @@ This prototype has no authentication. Run the backend locally.
 - [Product specification](PRODUCT_SPEC.md)
 - [Design system](DESIGN.md)
 - [Project status](PROJECT_STATUS.md)
-- [Manual testing](MANUAL_TESTING.md)
 - [AI integration](AI_VISUALIZATION_INTEGRATION.md)
 - [Artifact contract](STUDY_ARTIFACT_CONTRACT.md)
 
